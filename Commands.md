@@ -1,0 +1,17 @@
+# JOS Commands
+
+`exit` - Exit JOS.
+
+`print` - Print text that you enter on the next line.
+
+`date` - Print the current date in the format of mm-dd-yyyy.
+
+`time` - Print the version of JOS you are running.
+
+`help` - Print a list of commands (except `crash`).
+
+`cls` - Clear the console.
+
+`run` - _will do this part soon_
+
+`crash` - Simulate a crash with some error messages and loop infinitely.
