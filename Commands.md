@@ -6,7 +6,9 @@
 
 `date` - Print the current date in the format of mm-dd-yyyy.
 
-`time` - Print the version of JOS you are running.
+`time` - Print the current time in the format of HH:MM am/pm
+
+`ver` - Print the version of JOS you are running.
 
 `help` - Print a list of commands (except `crash`).
 
