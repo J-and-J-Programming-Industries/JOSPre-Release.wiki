@@ -4,9 +4,9 @@
 
 `print` - Print text that you enter on the next line.
 
-`date` - Print the current date in the format of mm-dd-yyyy.
+`date` - Print the current date in the format of MM-DD-YYYY.
 
-`time` - Print the current time in the format of HH:MM am/pm
+`time` - Print the current time in the format of hh:mm:ss.
 
 `ver` - Print the version of JOS you are running.
 
