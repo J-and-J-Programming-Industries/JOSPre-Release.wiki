@@ -10,6 +10,8 @@ Development status: In development
 
 ## Changelog
 
+1.3 Added file managment command, fixed running and exiting.
+
 1.2 Added new Kernel commands
 
 1.1 Kernel rewritten in FreeBASIC
