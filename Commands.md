@@ -35,3 +35,5 @@
 `rmdir` - Deletes a directory in the current directory.
 
 `pwd` - Prints path to current directory.
+
+`runwp` - Asks for command, then parameters, then runs it.
