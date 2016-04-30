@@ -10,6 +10,8 @@ Development status: In development
 
 ## Changelog
 
+1.4 Added `runwp` command.
+
 1.3 Added file managment command, fixed running and exiting.
 
 1.2 Added new Kernel commands
