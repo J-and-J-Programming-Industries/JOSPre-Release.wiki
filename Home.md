@@ -4,7 +4,7 @@ JOS is an operating system that is being written in FreeBASIC that is designed t
 
 Development status: In development
 
-% finished: 0.1%
+% finished: 0.2%
 
 [[Commands|Commands]]
 
