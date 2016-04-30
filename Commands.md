@@ -17,3 +17,21 @@
 `run` - Exit JOS and start the program at the location you enter.
 
 `crash` - Simulate a crash with some error messages and loop infinitely.
+
+`credits` - Show JOS credits.
+
+`ls` - Displays contents of current directory.
+
+`dir` - Same as "ls" command.
+
+`edit` - Launches "nano" text editor. Only works on Linux. Can be modified to launch other editors.
+
+`cd` - Changes current directory.
+
+`del` - Deletes a file.
+
+`mkdir` - Makes a directory in the current directory.
+
+`rmdir` - Deletes a directory in the current directory.
+
+`pwd` - Prints path to current directory.
