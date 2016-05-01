@@ -14,7 +14,7 @@
 
 `cls` - Clear the console.
 
-`run` - Exit JOS and start the program at the location you enter, then return to JOS once done.
+`run` - Exits JOS and starts the program at the location you enter, then returns to JOS once done.
 
 `crash` - Simulate a crash with some error messages and loop infinitely.
 
