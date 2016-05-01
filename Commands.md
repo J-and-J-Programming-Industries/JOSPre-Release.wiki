@@ -14,7 +14,7 @@
 
 `cls` - Clear the console.
 
-`run` - Exit JOS and start the program at the location you enter.
+`run` - Exit JOS and start the program at the location you enter, then return to JOS once done.
 
 `crash` - Simulate a crash with some error messages and loop infinitely.
 
@@ -24,7 +24,7 @@
 
 `dir` - Same as "ls" command.
 
-`edit` - Launches "nano" text editor. Only works on Linux. Can be modified to launch other editors.
+`edit` - Launches "nano" text editor on Linux, launches notepad on Windows. Can be modified to launch other editors.
 
 `cd` - Changes current directory.
 
